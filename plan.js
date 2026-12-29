@@ -94,7 +94,7 @@ var Plan = (function(){
 
   /* Qué conviene practicar a diario, según lo que te falta. Antes
      decía siempre "SQL y algoritmos" aunque ya supieras SQL. */
-  /* Que la ruta del plan la hayas elegido vos y no sea el valor con
+  /* Que la ruta del plan la hayas elegido tú y no sea el valor con
      el que nace el estado. Se sabe porque quedo guardada: cargar()
      solo la pisa si venia en lo guardado. */
   function rutaElegidaAMano(){

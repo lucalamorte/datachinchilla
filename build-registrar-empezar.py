@@ -113,7 +113,7 @@ parchar("index.html", [
     t: "Airflow", nivel: "Con Python sabido", i: "flow", u: "airflow.html", listo: true,''',
   u'''  {
     t: "No sé qué seguir", nivel: "Desde cero", i: "boss", u: "empezar.html", listo: true,
-    d: "Si no sabés qué camino seguir, éste es el camino. Un año de fundamentos en orden -CS50x, Python, SQL, Full Stack Open y nube- y después cuatro proyectos chicos para elegir con información tuya. Es la única que no termina en un puesto: termina en poder elegirlo.",
+    d: "Si no sabes qué camino seguir, éste es el camino. Un año de fundamentos en orden -CS50x, Python, SQL, Full Stack Open y nube- y después cuatro proyectos chicos para elegir con información tuya. Es la única que no termina en un puesto: termina en poder elegirlo.",
     s: "abrir la ruta"
   },
   {

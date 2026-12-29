@@ -436,7 +436,7 @@ var CATALOGO = [
   "ruta": "cs50",
   "n": 6,
   "t": "CS50x · Semana 5 · Estructuras de datos",
-  "d": "Listas enlazadas, tablas de hash y árboles. Lo que hay debajo de cada estructura que después usás sin mirar.",
+  "d": "Listas enlazadas, tablas de hash y árboles. Lo que hay debajo de cada estructura que después usas sin mirar.",
   "hs": "5 h",
   "nivel": "Curso 6",
   "pago": false
@@ -3186,7 +3186,7 @@ var CATALOGO = [
   "ruta": "empezar",
   "n": 1,
   "t": "CS50x, de Harvard",
-  "d": "El curso de introducción a las ciencias de la computación de Harvard, entero y gratis. Arranca moviendo bloques y termina con vos escribiendo C, Python y SQL. No es un curso de lenguajes: es el que te enseña a pensar un problema antes de escribir una línea.",
+  "d": "El curso de introducción a las ciencias de la computación de Harvard, entero y gratis. Arranca moviendo bloques y termina contigo escribiendo C, Python y SQL. No es un curso de lenguajes: es el que te enseña a pensar un problema antes de escribir una línea.",
   "hs": "60 horas",
   "nivel": "Curso 1",
   "pago": false
@@ -3197,7 +3197,7 @@ var CATALOGO = [
   "ruta": "empezar",
   "n": 2,
   "t": "CS50 Python",
-  "d": "Python de cero a orientación a objetos, del mismo equipo. Después de CS50x se entiende el doble: ya sabés qué está pasando abajo, así que esto es aprender a decirlo cómodo.",
+  "d": "Python de cero a orientación a objetos, del mismo equipo. Después de CS50x se entiende el doble: ya sabes qué está pasando abajo, así que esto es aprender a decirlo cómodo.",
   "hs": "50 horas",
   "nivel": "Curso 2",
   "pago": false
@@ -3230,7 +3230,7 @@ var CATALOGO = [
   "ruta": "empezar",
   "n": 5,
   "t": "Google Cloud: fundamentos de la nube",
-  "d": "Dónde vive eso que acabás de construir. Qué es una máquina virtual, un contenedor y una base administrada, y por qué una empresa paga por no tener servidores propios.",
+  "d": "Dónde vive eso que acabas de construir. Qué es una máquina virtual, un contenedor y una base administrada, y por qué una empresa paga por no tener servidores propios.",
   "hs": "5 horas",
   "nivel": "Curso 5",
   "pago": false
@@ -3241,7 +3241,7 @@ var CATALOGO = [
   "ruta": "empezar",
   "n": 6,
   "t": "Un proyecto chico de cada área",
-  "d": "Acá se terminan los cursos generales. Elegí cuatro áreas que te den curiosidad -datos, IA, backend, sistemas, lo que sea- y hacé un proyecto de fin de semana de cada una. Chico de verdad: algo que funcione, no algo que impresione.",
+  "d": "Acá se terminan los cursos generales. Elige cuatro áreas que te den curiosidad -datos, IA, backend, sistemas, lo que sea- y haz un proyecto de fin de semana de cada una. Chico de verdad: algo que funcione, no algo que impresione.",
   "hs": "40 horas",
   "nivel": "Curso 6",
   "pago": false
@@ -3252,7 +3252,7 @@ var CATALOGO = [
   "ruta": "empezar",
   "n": 7,
   "t": "Elegir a dónde vas",
-  "d": "Ahora sí la pregunta tiene respuesta. Con un año de fundamentos y cuatro proyectos encima, elegí el camino: backend, data engineering, IA, nube, frontend, testing. El sitio tiene una ruta para cada uno.",
+  "d": "Ahora sí la pregunta tiene respuesta. Con un año de fundamentos y cuatro proyectos encima, elige el camino: backend, data engineering, IA, nube, frontend, testing. El sitio tiene una ruta para cada uno.",
   "hs": "1 h",
   "nivel": "Curso 7",
   "pago": false

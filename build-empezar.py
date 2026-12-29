@@ -52,7 +52,7 @@ C = [
  # ---------------------------------------- 1. pensar como programador
  ("e01", 1, "60 horas", "school", True, "Certificado gratis de CS50",
   u"CS50x, de Harvard",
-  u"El curso de introducción a las ciencias de la computación de Harvard, entero y gratis. Arranca moviendo bloques y termina con vos escribiendo C, Python y SQL. No es un curso de lenguajes: es el que te enseña a pensar un problema antes de escribir una línea.",
+  u"El curso de introducción a las ciencias de la computación de Harvard, entero y gratis. Arranca moviendo bloques y termina contigo escribiendo C, Python y SQL. No es un curso de lenguajes: es el que te enseña a pensar un problema antes de escribir una línea.",
   u"Terminas este paso cuando entregas el proyecto final: algo tuyo, con lo que aprendiste.",
   [u"Es el mejor punto de partida que existe, y es gratis",
    u"Te deja pensando en problemas, no memorizando sintaxis",
@@ -61,7 +61,7 @@ C = [
 
  ("e02", 1, "50 horas", "code", False, "Certificado gratis de CS50",
   u"CS50 Python",
-  u"Python de cero a orientación a objetos, del mismo equipo. Después de CS50x se entiende el doble: ya sabés qué está pasando abajo, así que esto es aprender a decirlo cómodo.",
+  u"Python de cero a orientación a objetos, del mismo equipo. Después de CS50x se entiende el doble: ya sabes qué está pasando abajo, así que esto es aprender a decirlo cómodo.",
   u"Terminas este paso cuando entregas su proyecto final en Python.",
   [u"El lenguaje que más puertas abre: datos, backend, scripts, IA",
    u"Nueve semanas y un proyecto, cada una con su ejercicio",
@@ -71,9 +71,9 @@ C = [
  ("e03", 1, "35 horas", "sql", False, "Certificado gratis de CS50",
   u"CS50 SQL",
   u"Consultar, diseñar y escribir en una base de datos. Es la mitad del trabajo de casi cualquier puesto técnico, y la que más gente saltea por parecer aburrida.",
-  u"Terminas este paso cuando podés diseñar un esquema y consultarlo sin mirar apuntes.",
+  u"Terminas este paso cuando puedes diseñar un esquema y consultarlo sin mirar apuntes.",
   [u"Siete semanas, una por verbo: consultar, relacionar, diseñar, escribir",
-   u"Sirve igual si terminás en datos, en backend o en producto",
+   u"Sirve igual si terminas en datos, en backend o en producto",
    u"Es lo que separa pedirle los datos a alguien de ir a buscarlos"],
   "cs50.html"),
 
@@ -81,16 +81,16 @@ C = [
  ("e04", 2, "255 horas", "web", True, "Certificado gratis de la Universidad de Helsinki",
   u"Full Stack Open, de Helsinki",
   u"La aplicación entera: React adelante, Node atrás, base de datos, tests y despliegue. Está en español y lo publica la Universidad de Helsinki.",
-  u"Terminas este paso cuando tenés una aplicación tuya publicada y andando, con su base de datos.",
+  u"Terminas este paso cuando tienes una aplicación tuya publicada y andando, con su base de datos.",
   [u"Es el salto de 'hice ejercicios' a 'hice algo que funciona'",
-   u"Lo primero que podés mostrar en una entrevista",
+   u"Lo primero que puedes mostrar en una entrevista",
    u"Quince partes, con certificado de la universidad al terminar"],
   "fullstack.html"),
 
  ("e05", 2, "5 horas", "cloud", False, "Insignia de Google Cloud",
   u"Google Cloud: fundamentos de la nube",
-  u"Dónde vive eso que acabás de construir. Qué es una máquina virtual, un contenedor y una base administrada, y por qué una empresa paga por no tener servidores propios.",
-  u"Terminas este paso cuando entendés qué pasa entre que alguien escribe tu dirección y tu aplicación responde.",
+  u"Dónde vive eso que acabas de construir. Qué es una máquina virtual, un contenedor y una base administrada, y por qué una empresa paga por no tener servidores propios.",
+  u"Terminas este paso cuando entiendes qué pasa entre que alguien escribe tu dirección y tu aplicación responde.",
   [u"Después de publicar algo, esto deja de ser abstracto",
    u"Insignia de Google al terminar",
    u"Es la base común de nube, DevOps y data engineering"],
@@ -99,8 +99,8 @@ C = [
  # ---------------------------------------- 3. probar y elegir
  ("e06", 3, "40 horas", "build", False, "",
   u"Un proyecto chico de cada área",
-  u"Acá se terminan los cursos generales. Elegí cuatro áreas que te den curiosidad -datos, IA, backend, sistemas, lo que sea- y hacé un proyecto de fin de semana de cada una. Chico de verdad: algo que funcione, no algo que impresione.",
-  u"Terminas este paso cuando tenés cuatro cosas hechas y podés decir cuál te dio ganas de seguir.",
+  u"Acá se terminan los cursos generales. Elige cuatro áreas que te den curiosidad -datos, IA, backend, sistemas, lo que sea- y haz un proyecto de fin de semana de cada una. Chico de verdad: algo que funcione, no algo que impresione.",
+  u"Terminas este paso cuando tienes cuatro cosas hechas y puedes decir cuál te dio ganas de seguir.",
   [u"Ningún curso te va a decir qué te gusta: lo dice hacerlo",
    u"Cuatro fines de semana valen más que cuatro cursos más",
    u"Lo que no te gusta también es información, y se descubre rápido"],
@@ -108,10 +108,10 @@ C = [
 
  ("e07", 3, "1 h", "boss", True, "",
   u"Elegir a dónde vas",
-  u"Ahora sí la pregunta tiene respuesta. Con un año de fundamentos y cuatro proyectos encima, elegí el camino: backend, data engineering, IA, nube, frontend, testing. El sitio tiene una ruta para cada uno.",
+  u"Ahora sí la pregunta tiene respuesta. Con un año de fundamentos y cuatro proyectos encima, elige el camino: backend, data engineering, IA, nube, frontend, testing. El sitio tiene una ruta para cada uno.",
   u"Terminas este paso cuando sumás a tu semana la ruta del camino que elegiste.",
   [u"Es el único paso del sitio que no es estudiar, es decidir",
-   u"Elegís con información propia, no con descripciones de puestos",
+   u"Eliges con información propia, no con descripciones de puestos",
    u"Y si te equivocás, lo de abajo no se pierde: los fundamentos sirven para todas"],
   "index.html#rutas"),
 ]
@@ -162,7 +162,7 @@ def main():
         t = t.replace(viejo, nuevo)
 
     # --- los textos largos
-    LEAD = (u'<p class="hero-lead">Si no sabés qué camino seguir, éste es el camino. '
+    LEAD = (u'<p class="hero-lead">Si no sabes qué camino seguir, éste es el camino. '
             u'Un año de fundamentos en orden -pensar como programador, una herramienta que '
             u'sirve para todo, datos, y algo entero publicado- y después cuatro proyectos '
             u'chicos para tocar cada área. Al final de esto la pregunta "¿qué me gusta?" '
@@ -238,7 +238,7 @@ def main():
     t = t.replace(u'<a class="btn-quiet" href="https://scrumguides.org/" target="_blank" rel="noopener">',
                   u'<a class="btn-quiet" href="index.html#rutas">')
     t = t.replace(u'<span class="verb">Ir al sitio de</span><span class="dest">scrumguides.org</span>',
-                  u'<span class="verb">O mirá</span><span class="dest">las 23 rutas</span>')
+                  u'<span class="verb">O mira</span><span class="dest">las 23 rutas</span>')
 
     io.open(os.path.join(D, SALE), "w", encoding="utf-8", newline="").write(t)
 

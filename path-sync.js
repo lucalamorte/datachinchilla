@@ -117,7 +117,7 @@ var PathSync = (function(){
     INVALID_EMAIL: "ese mail no parece un mail",
     EXPIRED_OOB_CODE: "el link venció, pedí uno nuevo",
     INVALID_OOB_CODE: "el link no sirve, pedí uno nuevo",
-    TOO_MANY_ATTEMPTS_TRY_LATER: "demasiados intentos, probá de nuevo en un rato",
+    TOO_MANY_ATTEMPTS_TRY_LATER: "demasiados intentos, prueba de nuevo en un rato",
     OPERATION_NOT_ALLOWED: "esa forma de entrar no está activada en el proyecto"
   };
   function mensajeDe(data, status){

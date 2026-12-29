@@ -484,7 +484,7 @@ var TEMAS = {
   {
    "id": "no_se",
    "nombre": "Todavía no sé",
-   "resumen": "Querés entrar a tech y todavía no sabés a qué. Primero los fundamentos, y el camino se elige después con información tuya.",
+   "resumen": "Quieres entrar a tech y todavía no sabes a qué. Primero los fundamentos, y el camino se elige después con información tuya.",
    "distingue": "Es el único que no termina en un puesto: termina en poder elegirlo.",
    "temas": {
     "prog": 3,

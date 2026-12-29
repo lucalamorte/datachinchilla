@@ -5,7 +5,7 @@
 
    El CV no se sube a ningún lado. Entra como texto, se cruza contra
    el vocabulario de temas.js y sale una lista de pasos. Nada viaja,
-   nada se guarda salvo que vos guardes la ruta.
+   nada se guarda salvo que tú guardes la ruta.
 
    Cómo estima el nivel: contando señales distintas del mismo tema.
    Un CV que dice "SQL" dice menos que uno que dice "SQL, Postgres,

@@ -185,7 +185,7 @@ for a in sorted(os.listdir(D)):
 
     # 2. el titulo de la seccion
     t = t.replace(u"<h2>La constancia de esta ruta</h2>",
-                  u"<h2>Cuando termines, contalo</h2>", 1)
+                  u"<h2>Cuando termines, cuéntalo</h2>", 1)
     t = t.replace(u"Esta constancia la emito yo y solo dice que recorriste la guía. "
                   u"Los cursos que dejan credencial propia lo avisan en su paso del mapa.",
                   u"Terminar esta ruta es un logro y merece contarse. No es un "

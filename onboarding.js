@@ -49,7 +49,7 @@ var Onb = (function(){
         { t: "Vengo del desarrollo", temas: { prog: 3 } }
       ] },
     { id: "pantalla", sobre: "web", texto: "¿Construiste algo que se vea en pantalla?",
-      ayuda: "Una página, una app, aunque haya sido para vos.",
+      ayuda: "Una página, una app, aunque haya sido para ti.",
       opciones: [
         { t: "No, nunca", temas: {} },
         { t: "HTML y CSS, algo suelto", temas: { web: 1 } },
@@ -222,11 +222,11 @@ var Onb = (function(){
     /* Y pasa por la inferencia, como lo que sale del CV: decir que
        manejas la nube y que igual te ofrezcan los fundamentos de
        programación es justo lo que la inferencia evita, y no vale
-       menos porque lo dijiste vos. */
+       menos porque lo dijiste tú. */
     if(suma.length && typeof CV !== "undefined" && CV.inferir) out = CV.inferir(out);
     /* Lo que dices que no sabes gana contra lo que yo lei. El CV
        cuenta lo que hiciste, no lo que te quedo, y esa diferencia
-       solo la sabes vos. */
+       solo la sabes tú. */
     var fuera = estado.sacados || [];
     for(var j=0;j<fuera.length;j++) delete out[fuera[j]];
 
